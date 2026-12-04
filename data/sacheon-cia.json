@@ -1,7 +1,7 @@
 {
     "id":  "sacheon-cia",
     "name":  "사천당가의 CIA 비밀 요원",
-    "updatedAt":  "2026-12-05T07:13:09+09:00",
+    "updatedAt":  "2026-12-05T07:30:28+09:00",
     "naver":  {
                   "url":  "https://series.naver.com/novel/detail.series?productNo=14384564",
                   "productNo":  "14384564",
@@ -19,7 +19,7 @@
                                  "매일10시무료"
                              ],
                   "cover":  "https://comicthumb-phinf.pstatic.net/20260626_78/pocket_1782457078183OF5lu_JPEG/%BB%E7%C3%B5%B4%E7%B0%A1%C0%C7_CIA_%BA%F1%B9%D0_%BF%E4%BF%F8_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m600x314",
-                  "lastSuccess":  "2026-12-05T07:13:09+09:00",
+                  "lastSuccess":  "2026-12-05T07:30:28+09:00",
                   "lastError":  null
               },
     "munpia":  {
@@ -61,15 +61,15 @@
                    "cover":  "https://cdn1.munpia.com/v2/files/cover/2026/0616/12/FQrrTYgXMAA",
                    "introduction":  "사천 당가의 무인이었던 전생이 떠올랐다.\r\n그리고 떠난 미국 여행에서 하필 CIA 요원이랑 엮였다.",
                    "readers":  {
-                                   "male":  4669483,
-                                   "female":  479821,
+                                   "male":  4669530,
+                                   "female":  479824,
                                    "age10s":  1.6,
                                    "age20s":  5.7,
                                    "age30s":  25.9,
                                    "age40s":  32.3,
                                    "age50s":  34.6
                                },
-                   "lastSuccess":  "2026-12-05T07:13:09+09:00",
+                   "lastSuccess":  "2026-12-05T07:30:28+09:00",
                    "lastError":  null
                },
     "history":  [
@@ -1048,10 +1048,10 @@
                     {
                         "date":  "2026-12-05",
                         "platform":  "munpia",
-                        "at":  "2026-12-05T07:13:09+09:00",
-                        "views":  5391330,
-                        "likes":  197992,
-                        "prefers":  29494,
+                        "at":  "2026-12-05T07:30:28+09:00",
+                        "views":  5391380,
+                        "likes":  197993,
+                        "prefers":  29495,
                         "chapters":  245,
                         "characters":  1551124,
                         "rank":  60,
@@ -1060,7 +1060,7 @@
                     {
                         "date":  "2026-12-05",
                         "platform":  "naver",
-                        "at":  "2026-12-05T07:13:09+09:00",
+                        "at":  "2026-12-05T07:30:28+09:00",
                         "views":  4663000,
                         "viewsText":  "466.3만",
                         "comments":  5000,
@@ -1131,7 +1131,7 @@
                                         "num":  1,
                                         "title":  "네바다행 야간 버스",
                                         "date":  "2026-03-04",
-                                        "views":  114962,
+                                        "views":  114963,
                                         "likes":  2194,
                                         "comments":  80,
                                         "free":  true
@@ -1140,7 +1140,7 @@
                                         "num":  2,
                                         "title":  "뭐 하는 사람이라고요?",
                                         "date":  "2026-03-04",
-                                        "views":  94593,
+                                        "views":  94595,
                                         "likes":  2186,
                                         "comments":  64,
                                         "free":  true
@@ -1149,7 +1149,7 @@
                                         "num":  3,
                                         "title":  "여행의 해프닝",
                                         "date":  "2026-03-05",
-                                        "views":  90913,
+                                        "views":  90915,
                                         "likes":  2094,
                                         "comments":  66,
                                         "free":  true
@@ -1158,7 +1158,7 @@
                                         "num":  4,
                                         "title":  "좋은 제안",
                                         "date":  "2026-03-06",
-                                        "views":  90876,
+                                        "views":  90877,
                                         "likes":  2022,
                                         "comments":  114,
                                         "free":  true
@@ -1167,7 +1167,7 @@
                                         "num":  5,
                                         "title":  "홍콩 출장 (1)",
                                         "date":  "2026-03-07",
-                                        "views":  89400,
+                                        "views":  89401,
                                         "likes":  1879,
                                         "comments":  56,
                                         "free":  true
@@ -3120,7 +3120,7 @@
                                         "num":  222,
                                         "title":  "그런데 갑자기 닌자가 나타나더니 (2)",
                                         "date":  "2026-11-04",
-                                        "views":  2934,
+                                        "views":  2935,
                                         "likes":  165,
                                         "comments":  17,
                                         "free":  false
@@ -3129,7 +3129,7 @@
                                         "num":  223,
                                         "title":  "그런데 갑자기 닌자가 나타나더니 (3)",
                                         "date":  "2026-11-06",
-                                        "views":  2900,
+                                        "views":  2901,
                                         "likes":  178,
                                         "comments":  20,
                                         "free":  false
@@ -3147,7 +3147,7 @@
                                         "num":  225,
                                         "title":  "알튼 툴파르 마이닝 (1)  ",
                                         "date":  "2026-11-11",
-                                        "views":  2726,
+                                        "views":  2727,
                                         "likes":  171,
                                         "comments":  11,
                                         "free":  false
@@ -3156,7 +3156,7 @@
                                         "num":  226,
                                         "title":  "알튼 툴파르 마이닝 (2)  ",
                                         "date":  "2026-11-12",
-                                        "views":  2584,
+                                        "views":  2585,
                                         "likes":  166,
                                         "comments":  26,
                                         "free":  false
@@ -3201,7 +3201,7 @@
                                         "num":  231,
                                         "title":  "라일라 알 사피르 (2)",
                                         "date":  "2026-11-18",
-                                        "views":  2327,
+                                        "views":  2328,
                                         "likes":  152,
                                         "comments":  13,
                                         "free":  false
@@ -3237,7 +3237,7 @@
                                         "num":  235,
                                         "title":  "이달의 우수사원 (4)",
                                         "date":  "2026-11-23",
-                                        "views":  2170,
+                                        "views":  2171,
                                         "likes":  158,
                                         "comments":  21,
                                         "free":  false
@@ -3246,7 +3246,7 @@
                                         "num":  236,
                                         "title":  "셋업(Setup) (1)",
                                         "date":  "2026-11-24",
-                                        "views":  2152,
+                                        "views":  2153,
                                         "likes":  131,
                                         "comments":  18,
                                         "free":  false
@@ -3255,7 +3255,7 @@
                                         "num":  237,
                                         "title":  "셋업(Setup) (2)",
                                         "date":  "2026-11-25",
-                                        "views":  2060,
+                                        "views":  2062,
                                         "likes":  119,
                                         "comments":  10,
                                         "free":  false
@@ -3300,7 +3300,7 @@
                                         "num":  242,
                                         "title":  "큰 거 한방 (4)",
                                         "date":  "2026-12-01",
-                                        "views":  1751,
+                                        "views":  1753,
                                         "likes":  128,
                                         "comments":  18,
                                         "free":  false
@@ -3309,7 +3309,7 @@
                                         "num":  243,
                                         "title":  "큰 거 한방 (5)",
                                         "date":  "2026-12-02",
-                                        "views":  1687,
+                                        "views":  1689,
                                         "likes":  135,
                                         "comments":  15,
                                         "free":  false
@@ -3318,7 +3318,7 @@
                                         "num":  244,
                                         "title":  "굿바이, 하비비",
                                         "date":  "2026-12-03",
-                                        "views":  1524,
+                                        "views":  1528,
                                         "likes":  111,
                                         "comments":  8,
                                         "free":  false
@@ -3327,12 +3327,12 @@
                                         "num":  245,
                                         "title":  "정산의 시간 (1)",
                                         "date":  "2026-12-04",
-                                        "views":  909,
-                                        "likes":  75,
+                                        "views":  925,
+                                        "likes":  76,
                                         "comments":  10,
                                         "free":  false
                                     }
                                 ],
-                     "updatedAt":  "2026-12-05T07:13:09+09:00"
+                     "updatedAt":  "2026-12-05T07:30:28+09:00"
                  }
 }
