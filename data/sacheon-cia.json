@@ -1,7 +1,7 @@
 {
     "id":  "sacheon-cia",
     "name":  "사천당가의 CIA 비밀 요원",
-    "updatedAt":  "2026-12-06T07:02:08+09:00",
+    "updatedAt":  "2026-12-06T09:05:51+09:00",
     "naver":  {
                   "url":  "https://series.naver.com/novel/detail.series?productNo=14384564",
                   "productNo":  "14384564",
@@ -19,7 +19,7 @@
                                  "매일10시무료"
                              ],
                   "cover":  "https://comicthumb-phinf.pstatic.net/20260626_78/pocket_1782457078183OF5lu_JPEG/%BB%E7%C3%B5%B4%E7%B0%A1%C0%C7_CIA_%BA%F1%B9%D0_%BF%E4%BF%F8_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m600x314",
-                  "lastSuccess":  "2026-12-06T07:02:08+09:00",
+                  "lastSuccess":  "2026-12-06T09:05:51+09:00",
                   "lastError":  null
               },
     "munpia":  {
@@ -61,15 +61,15 @@
                    "cover":  "https://cdn1.munpia.com/v2/files/cover/2026/0616/12/FQrrTYgXMAA",
                    "introduction":  "사천 당가의 무인이었던 전생이 떠올랐다.\r\n그리고 떠난 미국 여행에서 하필 CIA 요원이랑 엮였다.",
                    "readers":  {
-                                   "male":  4672568,
-                                   "female":  480007,
+                                   "male":  4672662,
+                                   "female":  480018,
                                    "age10s":  1.6,
                                    "age20s":  5.7,
                                    "age30s":  25.9,
                                    "age40s":  32.3,
                                    "age50s":  34.6
                                },
-                   "lastSuccess":  "2026-12-06T07:02:08+09:00",
+                   "lastSuccess":  "2026-12-06T09:05:51+09:00",
                    "lastError":  null
                },
     "history":  [
@@ -1075,10 +1075,10 @@
                     {
                         "date":  "2026-12-06",
                         "platform":  "munpia",
-                        "at":  "2026-12-06T07:02:08+09:00",
-                        "views":  5394771,
-                        "likes":  198106,
-                        "prefers":  29498,
+                        "at":  "2026-12-06T09:05:51+09:00",
+                        "views":  5394891,
+                        "likes":  198107,
+                        "prefers":  29497,
                         "chapters":  245,
                         "characters":  1551124,
                         "rank":  null,
@@ -1087,7 +1087,7 @@
                     {
                         "date":  "2026-12-06",
                         "platform":  "naver",
-                        "at":  "2026-12-06T07:02:08+09:00",
+                        "at":  "2026-12-06T09:05:51+09:00",
                         "views":  4678000,
                         "viewsText":  "467.8만",
                         "comments":  5000,
@@ -1239,7 +1239,7 @@
                                         "num":  10,
                                         "title":  "회수",
                                         "date":  "2026-03-12",
-                                        "views":  79354,
+                                        "views":  79355,
                                         "likes":  1912,
                                         "comments":  43,
                                         "free":  true
@@ -1248,7 +1248,7 @@
                                         "num":  11,
                                         "title":  "추적",
                                         "date":  "2026-03-13",
-                                        "views":  77664,
+                                        "views":  77665,
                                         "likes":  1802,
                                         "comments":  70,
                                         "free":  true
@@ -1257,7 +1257,7 @@
                                         "num":  12,
                                         "title":  "마지막 밤",
                                         "date":  "2026-03-14",
-                                        "views":  75730,
+                                        "views":  75731,
                                         "likes":  2006,
                                         "comments":  55,
                                         "free":  true
@@ -1266,7 +1266,7 @@
                                         "num":  13,
                                         "title":  "뒷정리",
                                         "date":  "2026-03-15",
-                                        "views":  75623,
+                                        "views":  75624,
                                         "likes":  2025,
                                         "comments":  70,
                                         "free":  true
@@ -1275,7 +1275,7 @@
                                         "num":  14,
                                         "title":  "정산",
                                         "date":  "2026-03-16",
-                                        "views":  75438,
+                                        "views":  75439,
                                         "likes":  1937,
                                         "comments":  72,
                                         "free":  true
@@ -1284,7 +1284,7 @@
                                         "num":  15,
                                         "title":  "투자",
                                         "date":  "2026-03-17",
-                                        "views":  73596,
+                                        "views":  73597,
                                         "likes":  1853,
                                         "comments":  87,
                                         "free":  true
@@ -1293,7 +1293,7 @@
                                         "num":  16,
                                         "title":  "맥주 한 잔",
                                         "date":  "2026-03-18",
-                                        "views":  74025,
+                                        "views":  74026,
                                         "likes":  1927,
                                         "comments":  81,
                                         "free":  true
@@ -1302,7 +1302,7 @@
                                         "num":  17,
                                         "title":  "Welcome to Japan",
                                         "date":  "2026-03-19",
-                                        "views":  76289,
+                                        "views":  76290,
                                         "likes":  1954,
                                         "comments":  55,
                                         "free":  true
@@ -1311,7 +1311,7 @@
                                         "num":  18,
                                         "title":  "오사카 (1)",
                                         "date":  "2026-03-20",
-                                        "views":  71362,
+                                        "views":  71363,
                                         "likes":  1783,
                                         "comments":  42,
                                         "free":  true
@@ -1320,7 +1320,7 @@
                                         "num":  19,
                                         "title":  "오사카 (2)",
                                         "date":  "2026-03-21",
-                                        "views":  68408,
+                                        "views":  68409,
                                         "likes":  1922,
                                         "comments":  60,
                                         "free":  true
@@ -1329,7 +1329,7 @@
                                         "num":  20,
                                         "title":  "오사카 (3)",
                                         "date":  "2026-03-22",
-                                        "views":  70098,
+                                        "views":  70099,
                                         "likes":  1974,
                                         "comments":  71,
                                         "free":  true
@@ -1338,7 +1338,7 @@
                                         "num":  21,
                                         "title":  "야행(夜行) (1)",
                                         "date":  "2026-03-23",
-                                        "views":  68002,
+                                        "views":  68003,
                                         "likes":  2013,
                                         "comments":  85,
                                         "free":  true
@@ -1347,7 +1347,7 @@
                                         "num":  22,
                                         "title":  "야행(夜行) (2)",
                                         "date":  "2026-03-24",
-                                        "views":  67628,
+                                        "views":  67629,
                                         "likes":  1955,
                                         "comments":  56,
                                         "free":  true
@@ -1356,7 +1356,7 @@
                                         "num":  23,
                                         "title":  "야행(夜行) (3)",
                                         "date":  "2026-03-25",
-                                        "views":  66404,
+                                        "views":  66405,
                                         "likes":  2079,
                                         "comments":  87,
                                         "free":  true
@@ -1365,7 +1365,7 @@
                                         "num":  24,
                                         "title":  "야행(夜行) (4)",
                                         "date":  "2026-03-26",
-                                        "views":  67850,
+                                        "views":  67851,
                                         "likes":  2120,
                                         "comments":  120,
                                         "free":  true
@@ -1374,7 +1374,7 @@
                                         "num":  25,
                                         "title":  "캠프 피어리",
                                         "date":  "2026-03-27",
-                                        "views":  69588,
+                                        "views":  69589,
                                         "likes":  2011,
                                         "comments":  74,
                                         "free":  true
@@ -2490,7 +2490,7 @@
                                         "num":  149,
                                         "title":  "사냥개와 여우의 밤 (3)",
                                         "date":  "2026-08-09",
-                                        "views":  8002,
+                                        "views":  8003,
                                         "likes":  453,
                                         "comments":  24,
                                         "free":  false
@@ -2499,7 +2499,7 @@
                                         "num":  150,
                                         "title":  "사냥개와 여우의 밤 (4)",
                                         "date":  "2026-08-10",
-                                        "views":  8039,
+                                        "views":  8040,
                                         "likes":  524,
                                         "comments":  35,
                                         "free":  false
@@ -2508,7 +2508,7 @@
                                         "num":  151,
                                         "title":  "프라하의 크리스마스 (1)",
                                         "date":  "2026-08-11",
-                                        "views":  8034,
+                                        "views":  8035,
                                         "likes":  509,
                                         "comments":  68,
                                         "free":  false
@@ -2643,7 +2643,7 @@
                                         "num":  166,
                                         "title":  "블라디보스토크 (3)",
                                         "date":  "2026-08-31",
-                                        "views":  6727,
+                                        "views":  6728,
                                         "likes":  413,
                                         "comments":  30,
                                         "free":  false
@@ -2652,7 +2652,7 @@
                                         "num":  167,
                                         "title":  "팔라치 (1)",
                                         "date":  "2026-09-01",
-                                        "views":  6663,
+                                        "views":  6664,
                                         "likes":  415,
                                         "comments":  34,
                                         "free":  false
@@ -2661,7 +2661,7 @@
                                         "num":  168,
                                         "title":  "팔라치 (2)",
                                         "date":  "2026-09-02",
-                                        "views":  6591,
+                                        "views":  6592,
                                         "likes":  385,
                                         "comments":  19,
                                         "free":  false
@@ -2742,7 +2742,7 @@
                                         "num":  177,
                                         "title":  "경계 (1)",
                                         "date":  "2026-09-13",
-                                        "views":  5547,
+                                        "views":  5548,
                                         "likes":  285,
                                         "comments":  19,
                                         "free":  false
@@ -2751,7 +2751,7 @@
                                         "num":  178,
                                         "title":  "경계 (2)",
                                         "date":  "2026-09-14",
-                                        "views":  5454,
+                                        "views":  5455,
                                         "likes":  311,
                                         "comments":  29,
                                         "free":  false
@@ -2760,7 +2760,7 @@
                                         "num":  179,
                                         "title":  "경계 (3)",
                                         "date":  "2026-09-15",
-                                        "views":  5516,
+                                        "views":  5517,
                                         "likes":  321,
                                         "comments":  29,
                                         "free":  false
@@ -2769,7 +2769,7 @@
                                         "num":  180,
                                         "title":  "굿바이, 모스크바",
                                         "date":  "2026-09-16",
-                                        "views":  5731,
+                                        "views":  5732,
                                         "likes":  322,
                                         "comments":  20,
                                         "free":  false
@@ -2778,7 +2778,7 @@
                                         "num":  181,
                                         "title":  "특별 세션 (1)",
                                         "date":  "2026-09-17",
-                                        "views":  5734,
+                                        "views":  5735,
                                         "likes":  332,
                                         "comments":  31,
                                         "free":  false
@@ -2787,7 +2787,7 @@
                                         "num":  182,
                                         "title":  "특별 세션 (2)",
                                         "date":  "2026-09-18",
-                                        "views":  5620,
+                                        "views":  5621,
                                         "likes":  319,
                                         "comments":  25,
                                         "free":  false
@@ -2796,7 +2796,7 @@
                                         "num":  183,
                                         "title":  "특별 세션 (3)",
                                         "date":  "2026-09-20",
-                                        "views":  5546,
+                                        "views":  5547,
                                         "likes":  346,
                                         "comments":  23,
                                         "free":  false
@@ -2805,7 +2805,7 @@
                                         "num":  184,
                                         "title":  "별것 아닌 일",
                                         "date":  "2026-09-21",
-                                        "views":  5364,
+                                        "views":  5365,
                                         "likes":  273,
                                         "comments":  20,
                                         "free":  false
@@ -2814,7 +2814,7 @@
                                         "num":  185,
                                         "title":  "함정 (1)",
                                         "date":  "2026-09-22",
-                                        "views":  5161,
+                                        "views":  5162,
                                         "likes":  256,
                                         "comments":  18,
                                         "free":  false
@@ -2823,7 +2823,7 @@
                                         "num":  186,
                                         "title":  "함정 (2)",
                                         "date":  "2026-09-22",
-                                        "views":  5074,
+                                        "views":  5075,
                                         "likes":  279,
                                         "comments":  15,
                                         "free":  false
@@ -2832,7 +2832,7 @@
                                         "num":  187,
                                         "title":  "함정 (3)",
                                         "date":  "2026-09-22",
-                                        "views":  5146,
+                                        "views":  5147,
                                         "likes":  356,
                                         "comments":  50,
                                         "free":  false
@@ -2841,7 +2841,7 @@
                                         "num":  188,
                                         "title":  "다가오는 위기 (1)",
                                         "date":  "2026-09-23",
-                                        "views":  5029,
+                                        "views":  5030,
                                         "likes":  312,
                                         "comments":  26,
                                         "free":  false
@@ -2850,7 +2850,7 @@
                                         "num":  189,
                                         "title":  "다가오는 위기 (２)",
                                         "date":  "2026-09-24",
-                                        "views":  5049,
+                                        "views":  5050,
                                         "likes":  328,
                                         "comments":  26,
                                         "free":  false
@@ -2859,7 +2859,7 @@
                                         "num":  190,
                                         "title":  "남겨두는 것들",
                                         "date":  "2026-09-25",
-                                        "views":  5107,
+                                        "views":  5109,
                                         "likes":  337,
                                         "comments":  30,
                                         "free":  false
@@ -2868,7 +2868,7 @@
                                         "num":  191,
                                         "title":  "홍콩의 유령 (1)",
                                         "date":  "2026-09-28",
-                                        "views":  5076,
+                                        "views":  5078,
                                         "likes":  261,
                                         "comments":  21,
                                         "free":  false
@@ -2877,7 +2877,7 @@
                                         "num":  192,
                                         "title":  "홍콩의 유령 (2)",
                                         "date":  "2026-09-29",
-                                        "views":  4834,
+                                        "views":  4835,
                                         "likes":  294,
                                         "comments":  19,
                                         "free":  false
@@ -2886,7 +2886,7 @@
                                         "num":  193,
                                         "title":  "마카오 (1)",
                                         "date":  "2026-09-30",
-                                        "views":  4636,
+                                        "views":  4637,
                                         "likes":  261,
                                         "comments":  14,
                                         "free":  false
@@ -2895,7 +2895,7 @@
                                         "num":  194,
                                         "title":  "마카오 (2)",
                                         "date":  "2026-10-01",
-                                        "views":  4504,
+                                        "views":  4505,
                                         "likes":  241,
                                         "comments":  18,
                                         "free":  false
@@ -2904,7 +2904,7 @@
                                         "num":  195,
                                         "title":  "마카오 (3)",
                                         "date":  "2026-10-02",
-                                        "views":  4464,
+                                        "views":  4465,
                                         "likes":  256,
                                         "comments":  15,
                                         "free":  false
@@ -2913,7 +2913,7 @@
                                         "num":  196,
                                         "title":  "칼렘 베이 (1)",
                                         "date":  "2026-10-04",
-                                        "views":  4321,
+                                        "views":  4322,
                                         "likes":  236,
                                         "comments":  19,
                                         "free":  false
@@ -3048,7 +3048,7 @@
                                         "num":  211,
                                         "title":  "기다리는 사람들",
                                         "date":  "2026-10-22",
-                                        "views":  3885,
+                                        "views":  3886,
                                         "likes":  278,
                                         "comments":  35,
                                         "free":  false
@@ -3075,7 +3075,7 @@
                                         "num":  214,
                                         "title":  "골드 러시 (3)",
                                         "date":  "2026-10-26",
-                                        "views":  3357,
+                                        "views":  3358,
                                         "likes":  200,
                                         "comments":  22,
                                         "free":  false
@@ -3084,7 +3084,7 @@
                                         "num":  215,
                                         "title":  "골드 러시 (4)",
                                         "date":  "2026-10-27",
-                                        "views":  3362,
+                                        "views":  3363,
                                         "likes":  181,
                                         "comments":  19,
                                         "free":  false
@@ -3102,7 +3102,7 @@
                                         "num":  217,
                                         "title":  "신주쿠의 귀신 (2)",
                                         "date":  "2026-10-29",
-                                        "views":  3179,
+                                        "views":  3180,
                                         "likes":  170,
                                         "comments":  23,
                                         "free":  false
@@ -3111,7 +3111,7 @@
                                         "num":  218,
                                         "title":  "신주쿠의 귀신 (3)",
                                         "date":  "2026-10-30",
-                                        "views":  3096,
+                                        "views":  3097,
                                         "likes":  172,
                                         "comments":  16,
                                         "free":  false
@@ -3273,7 +3273,7 @@
                                         "num":  236,
                                         "title":  "셋업(Setup) (1)",
                                         "date":  "2026-11-24",
-                                        "views":  2187,
+                                        "views":  2188,
                                         "likes":  131,
                                         "comments":  18,
                                         "free":  false
@@ -3282,7 +3282,7 @@
                                         "num":  237,
                                         "title":  "셋업(Setup) (2)",
                                         "date":  "2026-11-25",
-                                        "views":  2096,
+                                        "views":  2099,
                                         "likes":  119,
                                         "comments":  10,
                                         "free":  false
@@ -3291,7 +3291,7 @@
                                         "num":  238,
                                         "title":  "셋업(Setup) (3)",
                                         "date":  "2026-11-26",
-                                        "views":  2053,
+                                        "views":  2057,
                                         "likes":  153,
                                         "comments":  26,
                                         "free":  false
@@ -3300,7 +3300,7 @@
                                         "num":  239,
                                         "title":  "큰 거 한방 (1)",
                                         "date":  "2026-11-27",
-                                        "views":  2027,
+                                        "views":  2032,
                                         "likes":  134,
                                         "comments":  12,
                                         "free":  false
@@ -3309,7 +3309,7 @@
                                         "num":  240,
                                         "title":  "큰 거 한방 (2)",
                                         "date":  "2026-11-29",
-                                        "views":  1938,
+                                        "views":  1942,
                                         "likes":  143,
                                         "comments":  18,
                                         "free":  false
@@ -3318,7 +3318,7 @@
                                         "num":  241,
                                         "title":  "큰 거 한방 (3)",
                                         "date":  "2026-11-30",
-                                        "views":  1894,
+                                        "views":  1897,
                                         "likes":  133,
                                         "comments":  17,
                                         "free":  false
@@ -3327,7 +3327,7 @@
                                         "num":  242,
                                         "title":  "큰 거 한방 (4)",
                                         "date":  "2026-12-01",
-                                        "views":  1835,
+                                        "views":  1837,
                                         "likes":  132,
                                         "comments":  19,
                                         "free":  false
@@ -3336,7 +3336,7 @@
                                         "num":  243,
                                         "title":  "큰 거 한방 (5)",
                                         "date":  "2026-12-02",
-                                        "views":  1785,
+                                        "views":  1788,
                                         "likes":  139,
                                         "comments":  17,
                                         "free":  false
@@ -3345,7 +3345,7 @@
                                         "num":  244,
                                         "title":  "굿바이, 하비비",
                                         "date":  "2026-12-03",
-                                        "views":  1681,
+                                        "views":  1686,
                                         "likes":  118,
                                         "comments":  10,
                                         "free":  false
@@ -3354,12 +3354,12 @@
                                         "num":  245,
                                         "title":  "정산의 시간 (1)",
                                         "date":  "2026-12-04",
-                                        "views":  1439,
-                                        "likes":  118,
+                                        "views":  1452,
+                                        "likes":  119,
                                         "comments":  14,
                                         "free":  false
                                     }
                                 ],
-                     "updatedAt":  "2026-12-06T07:02:08+09:00"
+                     "updatedAt":  "2026-12-06T09:05:51+09:00"
                  }
 }
