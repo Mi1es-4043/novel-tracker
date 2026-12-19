@@ -1,7 +1,7 @@
 {
     "id":  "sacheon-cia",
     "name":  "사천당가의 CIA 비밀 요원",
-    "updatedAt":  "2026-12-20T03:55:00+09:00",
+    "updatedAt":  "2026-12-20T04:07:04+09:00",
     "naver":  {
                   "url":  "https://series.naver.com/novel/detail.series?productNo=14384564",
                   "productNo":  "14384564",
@@ -19,7 +19,7 @@
                                  "매일10시무료"
                              ],
                   "cover":  "https://comicthumb-phinf.pstatic.net/20260626_78/pocket_1782457078183OF5lu_JPEG/%BB%E7%C3%B5%B4%E7%B0%A1%C0%C7_CIA_%BA%F1%B9%D0_%BF%E4%BF%F8_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m600x314",
-                  "lastSuccess":  "2026-12-20T03:55:00+09:00",
+                  "lastSuccess":  "2026-12-20T04:07:04+09:00",
                   "lastError":  null
               },
     "munpia":  {
@@ -61,15 +61,15 @@
                    "cover":  "https://cdn1.munpia.com/v2/files/cover/2026/0616/12/FQrrTYgXMAA",
                    "introduction":  "사천 당가의 무인이었던 전생이 떠올랐다.\r\n그리고 떠난 미국 여행에서 하필 CIA 요원이랑 엮였다.",
                    "readers":  {
-                                   "male":  4735762,
-                                   "female":  486717,
+                                   "male":  4735773,
+                                   "female":  486718,
                                    "age10s":  1.6,
                                    "age20s":  5.7,
                                    "age30s":  25.9,
                                    "age40s":  32.4,
                                    "age50s":  34.5
                                },
-                   "lastSuccess":  "2026-12-20T03:55:00+09:00",
+                   "lastSuccess":  "2026-12-20T04:07:04+09:00",
                    "lastError":  null
                },
     "history":  [
@@ -1453,9 +1453,9 @@
                     {
                         "date":  "2026-12-20",
                         "platform":  "munpia",
-                        "at":  "2026-12-20T03:55:00+09:00",
-                        "views":  5469286,
-                        "likes":  201388,
+                        "at":  "2026-12-20T04:07:04+09:00",
+                        "views":  5469298,
+                        "likes":  201389,
                         "prefers":  29499,
                         "chapters":  256,
                         "characters":  1616903,
@@ -1465,7 +1465,7 @@
                     {
                         "date":  "2026-12-20",
                         "platform":  "naver",
-                        "at":  "2026-12-20T03:55:00+09:00",
+                        "at":  "2026-12-20T04:07:04+09:00",
                         "views":  4865000,
                         "viewsText":  "486.5만",
                         "comments":  5400,
@@ -3313,7 +3313,7 @@
                                         "num":  195,
                                         "title":  "마카오 (3)",
                                         "date":  "2026-10-02",
-                                        "views":  4612,
+                                        "views":  4613,
                                         "likes":  262,
                                         "comments":  15,
                                         "free":  false
@@ -3421,7 +3421,7 @@
                                         "num":  207,
                                         "title":  "리청위의 귀환 (1)",
                                         "date":  "2026-10-18",
-                                        "views":  4116,
+                                        "views":  4117,
                                         "likes":  276,
                                         "comments":  23,
                                         "free":  false
@@ -3835,7 +3835,7 @@
                                         "num":  253,
                                         "title":  "마중 (1)",
                                         "date":  "2026-12-15",
-                                        "views":  1873,
+                                        "views":  1875,
                                         "likes":  159,
                                         "comments":  20,
                                         "free":  false
@@ -3844,7 +3844,7 @@
                                         "num":  254,
                                         "title":  "마중 (2)",
                                         "date":  "2026-12-16",
-                                        "views":  1781,
+                                        "views":  1782,
                                         "likes":  129,
                                         "comments":  19,
                                         "free":  false
@@ -3853,8 +3853,8 @@
                                         "num":  255,
                                         "title":  "뜻밖의 횡재 (1)",
                                         "date":  "2026-12-17",
-                                        "views":  1586,
-                                        "likes":  127,
+                                        "views":  1587,
+                                        "likes":  128,
                                         "comments":  13,
                                         "free":  false
                                     },
@@ -3862,12 +3862,12 @@
                                         "num":  256,
                                         "title":  "뜻밖의 횡재 (2)",
                                         "date":  "2026-12-19",
-                                        "views":  1324,
+                                        "views":  1326,
                                         "likes":  102,
                                         "comments":  10,
                                         "free":  false
                                     }
                                 ],
-                     "updatedAt":  "2026-12-20T03:55:00+09:00"
+                     "updatedAt":  "2026-12-20T04:07:04+09:00"
                  }
 }
