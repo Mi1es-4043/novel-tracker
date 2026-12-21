@@ -1,7 +1,7 @@
 {
     "id":  "sacheon-cia",
     "name":  "사천당가의 CIA 비밀 요원",
-    "updatedAt":  "2026-12-22T06:04:02+09:00",
+    "updatedAt":  "2026-12-22T07:16:08+09:00",
     "naver":  {
                   "url":  "https://series.naver.com/novel/detail.series?productNo=14384564",
                   "productNo":  "14384564",
@@ -19,7 +19,7 @@
                                  "매일10시무료"
                              ],
                   "cover":  "https://comicthumb-phinf.pstatic.net/20260626_78/pocket_1782457078183OF5lu_JPEG/%BB%E7%C3%B5%B4%E7%B0%A1%C0%C7_CIA_%BA%F1%B9%D0_%BF%E4%BF%F8_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m600x314",
-                  "lastSuccess":  "2026-12-22T06:04:02+09:00",
+                  "lastSuccess":  "2026-12-22T07:16:08+09:00",
                   "lastError":  null
               },
     "munpia":  {
@@ -61,15 +61,15 @@
                    "cover":  "https://cdn1.munpia.com/v2/files/cover/2026/0616/12/FQrrTYgXMAA",
                    "introduction":  "사천 당가의 무인이었던 전생이 떠올랐다.\r\n그리고 떠난 미국 여행에서 하필 CIA 요원이랑 엮였다.",
                    "readers":  {
-                                   "male":  4740515,
-                                   "female":  487085,
+                                   "male":  4740645,
+                                   "female":  487088,
                                    "age10s":  1.6,
                                    "age20s":  5.7,
                                    "age30s":  25.9,
                                    "age40s":  32.4,
                                    "age50s":  34.4
                                },
-                   "lastSuccess":  "2026-12-22T06:04:02+09:00",
+                   "lastSuccess":  "2026-12-22T07:16:08+09:00",
                    "lastError":  null
                },
     "history":  [
@@ -1507,19 +1507,19 @@
                     {
                         "date":  "2026-12-22",
                         "platform":  "munpia",
-                        "at":  "2026-12-22T06:04:02+09:00",
-                        "views":  5474723,
-                        "likes":  201663,
+                        "at":  "2026-12-22T07:16:08+09:00",
+                        "views":  5474860,
+                        "likes":  201669,
                         "prefers":  29484,
                         "chapters":  257,
                         "characters":  1622638,
-                        "rank":  85,
-                        "rankBest":  85
+                        "rank":  70,
+                        "rankBest":  70
                     },
                     {
                         "date":  "2026-12-22",
                         "platform":  "naver",
-                        "at":  "2026-12-22T06:04:02+09:00",
+                        "at":  "2026-12-22T07:16:08+09:00",
                         "views":  4888000,
                         "viewsText":  "488.8만",
                         "comments":  5400,
@@ -2674,7 +2674,7 @@
                                         "num":  118,
                                         "title":  "진솔한 이야기 (1)",
                                         "date":  "2026-07-03",
-                                        "views":  11512,
+                                        "views":  11513,
                                         "likes":  645,
                                         "comments":  43,
                                         "free":  false
@@ -2890,7 +2890,7 @@
                                         "num":  142,
                                         "title":  "알-샤바흐 (4)",
                                         "date":  "2026-07-30",
-                                        "views":  8369,
+                                        "views":  8370,
                                         "likes":  456,
                                         "comments":  15,
                                         "free":  false
@@ -3061,7 +3061,7 @@
                                         "num":  161,
                                         "title":  "테런스 월 (1)",
                                         "date":  "2026-08-23",
-                                        "views":  7399,
+                                        "views":  7400,
                                         "likes":  468,
                                         "comments":  37,
                                         "free":  false
@@ -3070,7 +3070,7 @@
                                         "num":  162,
                                         "title":  "테런스 월 (2)",
                                         "date":  "2026-08-24",
-                                        "views":  7345,
+                                        "views":  7346,
                                         "likes":  443,
                                         "comments":  39,
                                         "free":  false
@@ -3079,7 +3079,7 @@
                                         "num":  163,
                                         "title":  "테런스 월 (3)",
                                         "date":  "2026-08-25",
-                                        "views":  7335,
+                                        "views":  7336,
                                         "likes":  460,
                                         "comments":  40,
                                         "free":  false
@@ -3088,7 +3088,7 @@
                                         "num":  164,
                                         "title":  "블라디보스토크 (1)",
                                         "date":  "2026-08-26",
-                                        "views":  7079,
+                                        "views":  7080,
                                         "likes":  431,
                                         "comments":  33,
                                         "free":  false
@@ -3097,7 +3097,7 @@
                                         "num":  165,
                                         "title":  "블라디보스토크 (2)",
                                         "date":  "2026-08-27",
-                                        "views":  7004,
+                                        "views":  7005,
                                         "likes":  431,
                                         "comments":  36,
                                         "free":  false
@@ -3106,7 +3106,7 @@
                                         "num":  166,
                                         "title":  "블라디보스토크 (3)",
                                         "date":  "2026-08-31",
-                                        "views":  6832,
+                                        "views":  6833,
                                         "likes":  419,
                                         "comments":  30,
                                         "free":  false
@@ -3430,7 +3430,7 @@
                                         "num":  202,
                                         "title":  "칼렘 베이의 사람들",
                                         "date":  "2026-10-12",
-                                        "views":  4007,
+                                        "views":  4008,
                                         "likes":  240,
                                         "comments":  21,
                                         "free":  false
@@ -3682,7 +3682,7 @@
                                         "num":  230,
                                         "title":  "라일라 알 사피르 (1)",
                                         "date":  "2026-11-17",
-                                        "views":  2681,
+                                        "views":  2682,
                                         "likes":  190,
                                         "comments":  31,
                                         "free":  false
@@ -3691,7 +3691,7 @@
                                         "num":  231,
                                         "title":  "라일라 알 사피르 (2)",
                                         "date":  "2026-11-18",
-                                        "views":  2676,
+                                        "views":  2677,
                                         "likes":  164,
                                         "comments":  14,
                                         "free":  false
@@ -3700,7 +3700,7 @@
                                         "num":  232,
                                         "title":  "이달의 우수사원 (1)",
                                         "date":  "2026-11-19",
-                                        "views":  2685,
+                                        "views":  2686,
                                         "likes":  152,
                                         "comments":  10,
                                         "free":  false
@@ -3808,7 +3808,7 @@
                                         "num":  244,
                                         "title":  "굿바이, 하비비",
                                         "date":  "2026-12-03",
-                                        "views":  2423,
+                                        "views":  2424,
                                         "likes":  149,
                                         "comments":  11,
                                         "free":  false
@@ -3817,7 +3817,7 @@
                                         "num":  245,
                                         "title":  "정산의 시간 (1)",
                                         "date":  "2026-12-04",
-                                        "views":  2445,
+                                        "views":  2448,
                                         "likes":  179,
                                         "comments":  18,
                                         "free":  false
@@ -3826,7 +3826,7 @@
                                         "num":  246,
                                         "title":  "정산의 시간 (2)",
                                         "date":  "2026-12-07",
-                                        "views":  2369,
+                                        "views":  2370,
                                         "likes":  148,
                                         "comments":  13,
                                         "free":  false
@@ -3835,7 +3835,7 @@
                                         "num":  247,
                                         "title":  "파리 (1)",
                                         "date":  "2026-12-08",
-                                        "views":  2271,
+                                        "views":  2272,
                                         "likes":  138,
                                         "comments":  14,
                                         "free":  false
@@ -3907,7 +3907,7 @@
                                         "num":  255,
                                         "title":  "뜻밖의 횡재 (1)",
                                         "date":  "2026-12-17",
-                                        "views":  1780,
+                                        "views":  1781,
                                         "likes":  139,
                                         "comments":  13,
                                         "free":  false
@@ -3916,7 +3916,7 @@
                                         "num":  256,
                                         "title":  "뜻밖의 횡재 (2)",
                                         "date":  "2026-12-19",
-                                        "views":  1656,
+                                        "views":  1657,
                                         "likes":  123,
                                         "comments":  11,
                                         "free":  false
@@ -3925,12 +3925,12 @@
                                         "num":  257,
                                         "title":  "뜻밖의 횡재 (3)",
                                         "date":  "2026-12-21",
-                                        "views":  649,
-                                        "likes":  58,
+                                        "views":  733,
+                                        "likes":  64,
                                         "comments":  4,
                                         "free":  false
                                     }
                                 ],
-                     "updatedAt":  "2026-12-22T06:04:02+09:00"
+                     "updatedAt":  "2026-12-22T07:16:08+09:00"
                  }
 }
